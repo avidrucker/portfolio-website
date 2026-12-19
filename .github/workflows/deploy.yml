@@ -12,16 +12,20 @@ jobs:
     steps:
     - uses: actions/checkout@v2
 
+    - name: Set up pnpm
+      uses: pnpm/action-setup@v4
+
     - name: Set up Node.js
       uses: actions/setup-node@v2
       with:
         node-version: '20'
+        cache: pnpm
 
     - name: Install Dependencies
-      run: npm install
+      run: pnpm install --frozen-lockfile
 
     - name: Build React App
-      run: npm run build
+      run: pnpm build
 
     - name: Clean Target Directory
       uses: appleboy/ssh-action@master

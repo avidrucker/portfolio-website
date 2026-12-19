@@ -23,5 +23,6 @@
     "eslint-plugin-react-hooks": "^4.6.2",
     "eslint-plugin-react-refresh": "^0.4.7",
     "vite": "^7.3.0"
-  }
+  },
+  "packageManager": "pnpm@12.30.1"
 }
